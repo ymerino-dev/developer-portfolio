@@ -1,11 +1,16 @@
 <div align="center">
 
-  <!-- BANNER PRINCIPAL (TEXTO ENCAJADO PERFECTAMENTE EN EL CONTENEDOR DE GITHUB) -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:070A0F,45:0D1B2A,100:133B3A&height=210&section=header&text=NEXORA%20%E2%97%88%20LAB&fontSize=44&fontColor=F8FAFC&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20ECOSYSTEM%20%C2%B7%20WEB%20%C2%B7%20MOBILE%20%C2%B7%20CLOUD%20%C2%B7%20IOT&descSize=12&descAlignY=60&descColor=69D5C5" width="100%" alt="NEXORA LAB"/>
+  <!-- NUEVO BANNER REDISEÑADO: CYBER-PRISM (SHARK + SCALEIN) -->
+  <img src="https://capsule-render.vercel.app/api?type=shark&color=0:050811,50:0D1B2A,100:0F766E&height=215&section=header&text=NEXORA%20%E2%97%88%20LAB&fontSize=46&fontColor=F8FAFC&fontAlignY=38&animation=scaleIn&desc=CREATIVE%20ENGINEERING%20%C2%B7%20FULL-STACK%20%C2%B7%20CLOUD%20%C2%B7%20IOT&descSize=12&descAlignY=60&descColor=2DD4BF" width="100%" alt="NEXORA LAB Banner"/>
 
-  <!-- SUBTÍTULO DINÁMICO -->
+  <!-- TIPOGRAFÍA FUTURISTA: ORBITRON -->
   <a href="https://github.com/ymerino-dev">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2600&pause=900&color=69D5C5&center=true&vCenter=true&multiline=false&width=720&height=30&lines=%E2%9C%A6+Full-Stack+%26+Mobile+Engineering+%C2%B7+Kotlin+%26+React;%E2%97%88+Resilient+Spring+Boot+Microservices+%26+JWT+Security;%E2%8C%98+CI%2FCD+Pipelines+%26+5%2C000-Thread+Load+QA;%E2%9A%A1+IoT+Hardware+Prototyping+%28ESP32%2C+MQTT%2C+WebSockets%29" alt="Typing Animation"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=17&duration=2600&pause=900&color=2DD4BF&center=true&vCenter=true&multiline=false&width=740&height=34&lines=ARCHITECTING+SCALABLE+DIGITAL+SYSTEMS;FULL-STACK+%C2%B7+MICROSERVICES+%C2%B7+EDGE+IOT;ENGINEERED+BY+ANA+YANIRA+%E2%80%94+SIGNED+A." alt="Orbitron Typing"/>
+  </a>
+
+  <!-- SUBTÍTULO EDITORIAL: SPACE GROTESK -->
+  <a href="https://github.com/ymerino-dev">
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=500&size=14&duration=3100&pause=800&color=94A3B8&center=true&vCenter=true&multiline=false&width=740&height=26&lines=Del+prototipo+electr%C3%B3nico+a+arquitecturas+distribuidas+en+producci%C3%B3n;Explorando+IA%2C+resiliencia+cloud+y+desarrollo+m%C3%B3vil+nativo" alt="Space Grotesk Subtitle"/>
   </a>
 
   <br/>
@@ -16,13 +21,13 @@
 
   <br/><br/>
 
-  <!-- BARRA DE NAVEGACIÓN COMPACTA -->
+  <!-- BARRA DE NAVEGACIÓN -->
   <p>
-    <a href="#-manifiesto"><img src="https://img.shields.io/badge/◈_MANIFIESTO-0D1B2A?style=for-the-badge&logoColor=69D5C5" alt="Manifiesto"/></a>
-    <a href="#-proyectos-destacados"><img src="https://img.shields.io/badge/⌘_PROYECTOS-0EA5E9?style=for-the-badge&logoColor=white" alt="Proyectos"/></a>
-    <a href="#-arquitectura-y-aprendizaje"><img src="https://img.shields.io/badge/▸_ARQUITECTURA-0D1B2A?style=for-the-badge&logoColor=69D5C5" alt="Arquitectura"/></a>
-    <a href="#-stack-tecnológico"><img src="https://img.shields.io/badge/✦_STACK-0D1B2A?style=for-the-badge&logoColor=69D5C5" alt="Stack"/></a>
-    <a href="https://github.com/ymerino-dev?tab=repositories"><img src="https://img.shields.io/badge/↗_REPOSITORIOS-070A0F?style=for-the-badge&logo=github&logoColor=69D5C5" alt="Repos"/></a>
+    <a href="#-manifiesto"><img src="https://img.shields.io/badge/◈_MANIFIESTO-0D1B2A?style=for-the-badge&logoColor=2DD4BF" alt="Manifiesto"/></a>
+    <a href="#-proyectos-destacados"><img src="https://img.shields.io/badge/⌘_PROYECTOS-0D9488?style=for-the-badge&logoColor=white" alt="Proyectos"/></a>
+    <a href="#-arquitectura-y-aprendizaje"><img src="https://img.shields.io/badge/▸_ARQUITECTURA-0D1B2A?style=for-the-badge&logoColor=2DD4BF" alt="Arquitectura"/></a>
+    <a href="#-stack-tecnológico"><img src="https://img.shields.io/badge/✦_STACK-0D1B2A?style=for-the-badge&logoColor=2DD4BF" alt="Stack"/></a>
+    <a href="https://github.com/ymerino-dev?tab=repositories"><img src="https://img.shields.io/badge/↗_REPOSITORIOS-050811?style=for-the-badge&logo=github&logoColor=2DD4BF" alt="Repos"/></a>
   </p>
 
 </div>
