@@ -1,244 +1,303 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:070A0F,45:0D1B2A,100:133B3A&height=240&section=header&text=NEXORA%20%E2%97%88%20LAB&fontSize=56&fontColor=F8FAFC&fontAlignY=40&desc=COMPLETE%20SOFTWARE%20ENGINEERING%20ECOSYSTEM%20%C2%B7%20WEB%20%C2%B7%20MOBILE%20%C2%B7%20CLOUD%20%C2%B7%20IOT&descSize=13&descAlignY=66&descColor=69D5C5" width="100%" alt="NEXORA LAB"/>
-
-<br/>
-
-<a href="https://github.com/ymerino-dev">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=2600&pause=800&color=69D5C5&center=true&vCenter=true&multiline=false&width=820&height=36&lines=%E2%9C%A6+Full-Stack+%26+Mobile+Software+Engineering;%E2%97%88+Resilient+Microservices+%26+JWT+Security;%E2%8C%98+CI%2FCD+Pipelines+%26+5%2C000-Thread+Load+QA;%E2%9A%A1+IoT+Hardware+%28ESP32%2C+MQTT%2C+WebSockets%2C+LDR%29;%F0%9F%9A%80+Scalable+Product+Catalog+%E2%80%94+001+to+%E2%88%9E" alt="Typing Animation" />
-</a>
-
-<br/>
-
-<sub>
-  <strong>ENGINEERED & DESIGNED BY ANA YANIRA MERINO RAMOS</strong> &nbsp;·&nbsp; <code>@ymerino-dev</code> &nbsp;·&nbsp; <strong>LIMA, PERÚ</strong>
-</sub>
-
-<br/><br/>
-
-<p>
-  <a href="https://github.com/ymerino-dev"><strong><code>[ ↗ GITHUB ]</code></strong></a>
-  &nbsp;&nbsp;
-  <a href="#-identidad-y-propuesta-del-ecosistema"><strong><code>[ ◈ IDENTIDAD ]</code></strong></a>
-  &nbsp;&nbsp;
-  <a href="#-catálogo-completo-de-proyectos-001--010"><strong><code>[ ⌘ PROYECTOS ]</code></strong></a>
-  &nbsp;&nbsp;
-  <a href="#-arquitectura-y-conexiones"><strong><code>[ ▸ ARQUITECTURA ]</code></strong></a>
-  &nbsp;&nbsp;
-  <a href="#-casos-de-estudio-e-ingeniería-aplicada"><strong><code>[ ■ CASE STUDIES ]</code></strong></a>
-  &nbsp;&nbsp;
-  <a href="#-stack-completo-y-herramientas"><strong><code>[ ✦ STACK & TOOLS ]</code></strong></a>
-</p>
-
-</div>
-
----
-
-## ◈ Identidad y Propuesta del Ecosistema
+<!-- ===================================================================== -->
+<!-- NEXORA LAB · ECOSYSTEM README HUB (BY A. — ANA YANIRA)                -->
+<!-- ===================================================================== -->
 
 <table>
   <tr>
-    <td width="58%" valign="top">
-      <h3>Un ecosistema vivo, no repositorios sueltos</h3>
-      <p>
-        <strong>NEXORA LAB</strong> es mi marca, identidad y laboratorio personal de desarrollo de software. Nace para agrupar, presentar y documentar todo lo que construyo hoy y lo que construiré en el futuro: aplicaciones web, plataformas full-stack, apps móviles nativas, microservicios distribuidos, seguridad JWT, pipelines CI/CD, pruebas de carga y prototipos IoT.
-      </p>
-      <p>
-        Cada aplicación vive en su <strong>propio repositorio independiente</strong> con su código, versiones y documentación propia, mientras este repositorio actúa como <strong>centro de presentación, catálogo y arquitectura</strong> listo para escalar desde <code>001</code> hasta <code>∞</code> sin tener que rehacer todo desde cero.
-      </p>
+    <!-- ================================================================= -->
+    <!-- COLUMNA IZQUIERDA: SIDEBAR + PERFIL + FIRMA (26% ANCHO)           -->
+    <!-- ================================================================= -->
+    <td width="26%" valign="top" align="center">
+
+      <br/>
+      <!-- LOGO NEXORA LAB -->
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:070A0F,100:0D1B2A&height=90&text=N&fontSize=44&fontColor=38BDF8&desc=NEXORA%20LAB&descSize=12&descAlignY=82&descColor=F8FAFC" width="100%" alt="NEXORA LAB"/>
+
+      <sub><code>BUILD · INNOVATE · SCALE</code></sub>
+
+      <br/><br/>
+
+      <!-- MENÚ DE NAVEGACIÓN INTERACTIVO -->
+      <table width="100%">
+        <tr><td align="left"><a href="#-nexora-lab">🏠 <strong>Inicio</strong></a></td></tr>
+        <tr><td align="left"><a href="#-mi-ecosistema">💠 <strong>Ecosistema</strong></a></td></tr>
+        <tr><td align="left"><a href="#-catálogo-de-proyectos">🗂️ <strong>Proyectos</strong></a></td></tr>
+        <tr><td align="left"><a href="#-arquitectura-del-ecosistema">🔗 <strong>Arquitectura</strong></a></td></tr>
+        <tr><td align="left"><a href="#-casos-de-estudio">📐 <strong>Casos de Estudio</strong></a></td></tr>
+        <tr><td align="left"><a href="#-stack--herramientas">⚙️ <strong>Stack & Tools</strong></a></td></tr>
+        <tr><td align="left"><a href="#-aprendizaje-y-próximos-retos">🚀 <strong>Roadmap</strong></a></td></tr>
+      </table>
+
+      <br/>
+
+      <!-- TARJETA DE PERFIL -->
+      <table width="100%">
+        <tr>
+          <td align="center">
+            <br/>
+            <img src="https://avatars.githubusercontent.com/ymerino-dev" width="96" height="96" alt="Ana Yanira"/>
+            <h4>Ana Yanira</h4>
+            <code>@ymerino-dev</code><br/>
+            <sub>📍 Lima, Perú</sub>
+            <br/><br/>
+            <em>"Ideas que se convierten en soluciones digitales."</em>
+            <br/><br/>
+            <!-- REDES SOCIALES -->
+            <a href="https://github.com/ymerino-dev"><img src="https://img.shields.io/badge/-GitHub-0D1B2A?style=flat-square&logo=github&logoColor=69D5C5" alt="GitHub"/></a>
+            <a href="https://www.linkedin.com"><img src="https://img.shields.io/badge/-LinkedIn-0D1B2A?style=flat-square&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"/></a>
+            <br/><br/>
+            <strong>Signed by <code>A.</code></strong>
+          </td>
+        </tr>
+      </table>
+
     </td>
-    <td width="42%" valign="top">
-      <pre>
-┌─────────────────────────────────────────┐
-│  NEXORA_LAB // BRAND_&_ECOSYSTEM        │
-├─────────────────────────────────────────┤
-│  • Brand Name : NEXORA LAB              │
-│  • Author     : Ana Yanira Merino Ramos │
-│  • Handle     : @ymerino-dev            │
-│  • Concept    : Ideas become digital    │
-│                 solutions               │
-│  • Palette    : #101820 · #69D5C5       │
-│                 #F3F0E9 · #718096       │
-│  • Catalog    : 001 ────────────────► ∞ │
-└─────────────────────────────────────────┘
-      </pre>
+
+    <!-- ================================================================= -->
+    <!-- COLUMNA DERECHA: DASHBOARD PRINCIPAL (74% ANCHO)                  -->
+    <!-- ================================================================= -->
+    <td width="74%" valign="top">
+
+      <!-- BARRA SUPERIOR DE ESTADO -->
+      <p align="right">
+        <img src="https://img.shields.io/badge/PORTAFOLIO-001_%E2%86%92_%E2%88%9E-0D1B2A?style=flat-square&labelColor=070A0F&color=69D5C5" alt="Portafolio"/>
+        &nbsp;
+        <img src="https://img.shields.io/badge/STATUS-ONLINE-10B981?style=flat-square&labelColor=070A0F" alt="Online"/>
+      </p>
+
+      <!-- HERO BANNER CON ESTÉTICA ORBITAL -->
+      <div align="center">
+        <img src="https://capsule-render.vercel.app/api?type=waving&color=0:070A0F,50:0F2942,100:1E1B4B&height=210&section=header&text=NEXORA%20LAB&fontSize=50&fontColor=F8FAFC&fontAlignY=38&desc=COMPLETE%20SOFTWARE%20ENGINEERING%20ECOSYSTEM%20%C2%B7%20WEB%20%C2%B7%20MOBILE%20%C2%B7%20CLOUD%20%C2%B7%20IOT%20%C2%B7%20AI&descSize=11&descAlignY=62&descColor=38BDF8" width="100%" alt="Hero NEXORA LAB"/>
+      </div>
+
+      <p>
+        Un ecosistema vivo de proyectos, soluciones y aprendizajes para construir un futuro más inteligente. Cada tarjeta conecta directamente con su <strong>repositorio independiente</strong> en GitHub.
+      </p>
+
+      <p>
+        <a href="#-catálogo-de-proyectos"><img src="https://img.shields.io/badge/Explorar_Proyectos_%E2%86%92-0EA5E9?style=for-the-badge&logoColor=white" alt="Explorar"/></a>
+        &nbsp;
+        <a href="https://github.com/ymerino-dev?tab=repositories"><img src="https://img.shields.io/badge/%E2%96%B6_Ver_Todos_los_Repos-0D1B2A?style=for-the-badge&logo=github&logoColor=69D5C5" alt="Repos"/></a>
+      </p>
+
+      <hr/>
+
+      <!-- =============================================================== -->
+      <!-- SECCIÓN 1: MI ECOSISTEMA (6 TRACKS EN GRID 3x2)                 -->
+      <!-- =============================================================== -->
+      <h3 id="-mi-ecosistema">💠 Mi Ecosistema <sub><code>Un laboratorio de ingeniería en constante evolución · 001 hasta ∞</code></sub></h3>
+
+      <table width="100%">
+        <tr>
+          <td width="33%" valign="top">
+            <a href="#-catálogo-de-proyectos"><strong>📱 01. Mobile</strong></a><br/>
+            <sub>Kotlin · Jetpack Compose · MVVM</sub><br/>
+            <code>Room · Firebase · osmdroid</code>
+          </td>
+          <td width="33%" valign="top">
+            <a href="#-catálogo-de-proyectos"><strong>🌐 02. Web</strong></a><br/>
+            <sub>React · TypeScript · Node.js</sub><br/>
+            <code>UI/UX · Dashboards · REST</code>
+          </td>
+          <td width="33%" valign="top">
+            <a href="#-catálogo-de-proyectos"><strong>🗄️ 03. Backend</strong></a><br/>
+            <sub>Spring Boot · Django · JWT</sub><br/>
+            <code>Microservices · PostgreSQL</code>
+          </td>
+        </tr>
+        <tr>
+          <td width="33%" valign="top">
+            <a href="#-catálogo-de-proyectos"><strong>♾️ 04. DevOps & QA</strong></a><br/>
+            <sub>Jenkins · JMeter · Nginx</sub><br/>
+            <code>Ubuntu · Load Testing 5k</code>
+          </td>
+          <td width="33%" valign="top">
+            <a href="#-catálogo-de-proyectos"><strong>⚡ 05. IoT & Hardware</strong></a><br/>
+            <sub>ESP32 · Arduino · MQTT</sub><br/>
+            <code>WebSockets · Mosquitto · LDR</code>
+          </td>
+          <td width="33%" valign="top">
+            <a href="#-catálogo-de-proyectos"><strong>✨ 06. IA & Automation</strong></a><br/>
+            <sub>MediaPipe · Computer Vision</sub><br/>
+            <code>Real-Time Recognition</code>
+          </td>
+        </tr>
+      </table>
+
+      <hr/>
+
+      <!-- =============================================================== -->
+      <!-- SECCIÓN 2: CATÁLOGO DE PROYECTOS (ENLACES A REPOSITORIOS)       -->
+      <!-- =============================================================== -->
+      <h3 id="-catálogo-de-proyectos">💠 Catálogo de Proyectos <sub><code>Haz clic en cada proyecto para ir directo a su repositorio</code></sub></h3>
+
+      <!-- FILA 1 DE PROYECTOS DESTACADOS -->
+      <table width="100%">
+        <tr>
+          <td width="33%" valign="top">
+            <img src="https://img.shields.io/badge/001-Mobile_+_Web_+_IA-0EA5E9?style=flat-square" alt="001"/><br/>
+            <h4><a href="https://github.com/ymerino-dev/senasapp">SeñasApp</a></h4>
+            <p>Traducción de lengua de señas en tiempo real con IA (MediaPipe), app Kotlin y web React.</p>
+            <a href="https://github.com/ymerino-dev/senasapp"><strong>Ver Repositorio →</strong></a>
+          </td>
+          <td width="33%" valign="top">
+            <img src="https://img.shields.io/badge/002-Commerce_%26_Ops-F59E0B?style=flat-square" alt="002"/><br/>
+            <h4><a href="https://github.com/ymerino-dev/rossy-app">Rossy App</a></h4>
+            <p>Sistema de gestión comercial, control de ventas e inventario en tiempo real.</p>
+            <a href="https://github.com/ymerino-dev/rossy-app"><strong>Ver Repositorio →</strong></a>
+          </td>
+          <td width="33%" valign="top">
+            <img src="https://img.shields.io/badge/003-Digital_Reading-8B5CF6?style=flat-square" alt="003"/><br/>
+            <h4><a href="https://github.com/ymerino-dev/bookverse">BOOKVERSE</a></h4>
+            <p>Plataforma web organizada para lectura, gestión y catálogo de colecciones literarias.</p>
+            <a href="https://github.com/ymerino-dev/bookverse"><strong>Ver Repositorio →</strong></a>
+          </td>
+        </tr>
+        <tr>
+          <td width="33%" valign="top">
+            <img src="https://img.shields.io/badge/004-Android_+_Maps-10B981?style=flat-square" alt="004"/><br/>
+            <h4><a href="https://github.com/ymerino-dev/campus-gps">CampusGPS & Muro</a></h4>
+            <p>Apps Android en Kotlin + Compose con OpenStreetMap, Firebase Auth y caché Room.</p>
+            <a href="https://github.com/ymerino-dev/campus-gps"><strong>Ver Repositorio →</strong></a>
+          </td>
+          <td width="33%" valign="top">
+            <img src="https://img.shields.io/badge/005-IoT_%26_Sensors-06B6D4?style=flat-square" alt="005"/><br/>
+            <h4><a href="https://github.com/ymerino-dev/kyoto-03-iot">Kyoto 03 & ESP32 Lab</a></h4>
+            <p>Monitor de decibelios 3D, control ESP32 vía WebSockets, broker MQTT y circuito LDR.</p>
+            <a href="https://github.com/ymerino-dev/kyoto-03-iot"><strong>Ver Repositorio →</strong></a>
+          </td>
+          <td width="33%" valign="top" align="center">
+            <br/>
+            <h2><code>+6</code></h2>
+            <strong>Proyectos en Catálogo</strong><br/>
+            <sub>Microservicios · JWT · CI/CD</sub><br/><br/>
+            <a href="#-más-proyectos-del-ecosistema-006--011"><strong>Desplegar Todos ↓</strong></a>
+          </td>
+        </tr>
+      </table>
+
+      <!-- DESPLEGABLE INTERACTIVO PARA LOS PROYECTOS 006 AL 011+ -->
+      <details id="-más-proyectos-del-ecosistema-006--011">
+        <summary><strong>📂 Ver Catálogo Extendido (006 — 011+ · Backend, Microservicios, DevOps & Aprendizaje)</strong></summary>
+        <br/>
+        <table width="100%">
+          <tr>
+            <th>ID</th>
+            <th>Proyecto / Laboratorio</th>
+            <th>Tecnologías Clave</th>
+            <th>Enlace Directo</th>
+          </tr>
+          <tr>
+            <td><code>006</code></td>
+            <td><strong>Resilient Microservices</strong> (Retry & Bulkhead)</td>
+            <td>Java 21, Spring Boot 3, Resilience4j</td>
+            <td><a href="https://github.com/ymerino-dev"><code>Repo →</code></a></td>
+          </tr>
+          <tr>
+            <td><code>007</code></td>
+            <td><strong>Service Discovery & Rental System</strong></td>
+            <td>Eureka Server, API Gateway, MySQL</td>
+            <td><a href="https://github.com/ymerino-dev"><code>Repo →</code></a></td>
+          </tr>
+          <tr>
+            <td><code>008</code></td>
+            <td><strong>Secure REST API (JWT + RBAC)</strong></td>
+            <td>Spring Security, Stateless JWT</td>
+            <td><a href="https://github.com/ymerino-dev"><code>Repo →</code></a></td>
+          </tr>
+          <tr>
+            <td><code>009</code></td>
+            <td><strong>PetClinic CI/CD & JMeter Load QA</strong></td>
+            <td>Jenkinsfile, Nginx, Ubuntu, 5k hilos</td>
+            <td><a href="https://github.com/ymerino-dev"><code>Repo →</code></a></td>
+          </tr>
+          <tr>
+            <td><code>010</code></td>
+            <td><strong>ESP8266/ESP32 Mosquitto MQTT Lab</strong></td>
+            <td>C++, Eclipse Mosquitto, Ubuntu</td>
+            <td><a href="https://github.com/ymerino-dev"><code>Repo →</code></a></td>
+          </tr>
+          <tr>
+            <td><code>011+</code></td>
+            <td><strong>Próximos Experimentos & Propuestas</strong></td>
+            <td>Cloud, IA Generativa, Automatización</td>
+            <td><a href="https://github.com/ymerino-dev?tab=repositories"><code>Explorar →</code></a></td>
+          </tr>
+        </table>
+      </details>
+
+      <hr/>
+
+      <!-- =============================================================== -->
+      <!-- SECCIÓN 3: BENTO GRID INFERIOR (ARQUITECTURA / STACK / CASOS)   -->
+      <!-- =============================================================== -->
+      <table width="100%">
+        <tr>
+          <!-- TARJETA 1: ARQUITECTURA -->
+          <td width="34%" valign="top">
+            <h4 id="-arquitectura-del-ecosistema">💠 Arquitectura del Ecosistema</h4>
+            <sub>Conexiones que impulsan la innovación</sub>
+            <ul>
+              <li><code>Frontend</code> → React, Compose</li>
+              <li><code>Gateway</code> → REST, WebSockets, MQTT</li>
+              <li><code>Backend</code> → Spring Boot, Django</li>
+              <li><code>Data</code> → PostgreSQL, MySQL, Room</li>
+            </ul>
+            <a href="#-diagrama-de-arquitectura"><strong>Ver Arquitectura →</strong></a>
+          </td>
+
+          <!-- TARJETA 2: STACK & HERRAMIENTAS -->
+          <td width="33%" valign="top">
+            <h4 id="-stack--herramientas">💠 Stack & Herramientas</h4>
+            <sub>Tecnologías que dan vida a mis ideas</sub><br/><br/>
+            <img src="https://img.shields.io/badge/Java-0D1B2A?style=flat-square&logo=openjdk&logoColor=F59E0B" alt="Java"/>
+            <img src="https://img.shields.io/badge/Kotlin-0D1B2A?style=flat-square&logo=kotlin&logoColor=A78BFA" alt="Kotlin"/>
+            <img src="https://img.shields.io/badge/React-0D1B2A?style=flat-square&logo=react&logoColor=38BDF8" alt="React"/>
+            <img src="https://img.shields.io/badge/Spring-0D1B2A?style=flat-square&logo=springboot&logoColor=10B981" alt="Spring"/>
+            <img src="https://img.shields.io/badge/Python-0D1B2A?style=flat-square&logo=python&logoColor=FBBF24" alt="Python"/>
+            <img src="https://img.shields.io/badge/Jenkins-0D1B2A?style=flat-square&logo=jenkins&logoColor=EF4444" alt="Jenkins"/>
+            <img src="https://img.shields.io/badge/ESP32-0D1B2A?style=flat-square&logo=espressif&logoColor=69D5C5" alt="ESP32"/>
+            <br/><br/>
+            <a href="#-roadmap-y-aprendizaje"><strong>Ver Stack Completo →</strong></a>
+          </td>
+
+          <!-- TARJETA 3: CASOS DE ESTUDIO -->
+          <td width="33%" valign="top">
+            <h4 id="-casos-de-estudio">💠 Casos de Estudio</h4>
+            <sub>Ingeniería aplicada en acción</sub>
+            <ul>
+              <li>✅ <strong>Problema:</strong> Latencia y concurrencia</li>
+              <li>✅ <strong>Solución:</strong> Retry, Bulkhead & Cache</li>
+              <li>✅ <strong>Arquitectura:</strong> Microservicios</li>
+              <li>✅ <strong>Resultados:</strong> 5,000 hilos QA</li>
+            </ul>
+            <a href="https://github.com/ymerino-dev"><strong>Leer Más →</strong></a>
+          </td>
+        </tr>
+      </table>
+
     </td>
   </tr>
 </table>
 
 ---
 
-## ◈ Catálogo Completo de Proyectos `[001 — 010+]`
+<!-- ===================================================================== -->
+<!-- SECCIÓN EXPANDIBLE: DIAGRAMA DE ARQUITECTURA + ROADMAP DE APRENDIZAJE -->
+<!-- ===================================================================== -->
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><code>001</code> · SeñasApp</h3>
-      <p><strong><code>Real-Time Sign Language</code> · <code>Mobile + Web + AI</code></strong></p>
-      <p>
-        Plataforma de traducción de lengua de señas en tiempo real con reconocimiento de puntos clave de manos, integrando aplicación móvil, vistas web para usuarios y administradores, y servicios backend conectados a base de datos compartida.
-      </p>
-      <ul>
-        <li><strong>Mobile:</strong> Kotlin, Jetpack Compose, arquitectura MVVM</li>
-        <li><strong>Web:</strong> React (interfaces de usuario y administración)</li>
-        <li><strong>Backend & Data:</strong> Spring Boot, Django, PostgreSQL (<code>senasapp_db</code>), MediaPipe</li>
-      </ul>
-      <p><a href="https://github.com/ymerino-dev"><strong>Ver en GitHub →</strong></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><code>002</code> · Rossy App</h3>
-      <p><strong><code>Commerce & Operations</code> · <code>Sales & Inventory</code></strong></p>
-      <p>
-        Aplicación de ventas y control de inventario pensada para la gestión comercial, registro de operaciones y seguimiento de stock.
-      </p>
-      <ul>
-        <li><strong>Frontend:</strong> React con interfaz enfocada en gestión</li>
-        <li><strong>Backend:</strong> API REST y lógica de inventario y ventas</li>
-        <li><strong>Persistencia:</strong> Base de datos relacional</li>
-      </ul>
-      <p><a href="https://github.com/ymerino-dev"><strong>Ver en GitHub →</strong></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><code>003</code> · BOOKVERSE</h3>
-      <p><strong><code>Digital Reading Platform</code> · <code>Catalog & UX</code></strong></p>
-      <p>
-        Plataforma web orientada a la gestión, catálogo y lectura organizada de libros digitales y colecciones literarias.
-      </p>
-      <ul>
-        <li><strong>Frontend:</strong> React + TypeScript</li>
-        <li><strong>Arquitectura:</strong> Componentes modulares y catálogo escalable</li>
-        <li><strong>Integración:</strong> Consumo de APIs REST</li>
-      </ul>
-      <p><a href="https://github.com/ymerino-dev"><strong>Ver en GitHub →</strong></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><code>004</code> · Resilient Microservices (Retry & Bulkhead)</h3>
-      <p><strong><code>Fault Tolerance</code> · <code>Spring Boot Microservices</code></strong></p>
-      <p>
-        Arquitectura de microservicios (<code>cliente-service</code> y <code>producto-service</code>) con patrones de resiliencia ante latencias simuladas y fallos.
-      </p>
-      <ul>
-        <li><strong>Patrones:</strong> Retry y Bulkhead configurados en <code>application.yml</code></li>
-        <li><strong>Pruebas:</strong> Simulación de retrasos y tolerancia a fallos</li>
-        <li><strong>Stack:</strong> Java (JDK 21/25), Spring Boot (3.3.x/3.5.x)</li>
-      </ul>
-      <p><a href="https://github.com/ymerino-dev"><strong>Ver en GitHub →</strong></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><code>005</code> · Service Discovery, Gateway & Rental System</h3>
-      <p><strong><code>Distributed Architecture</code> · <code>Spring Cloud</code></strong></p>
-      <p>
-        Arquitecturas de microservicios con registro dinámico, gateway centralizado y gestión de entidades/bases de datos separadas (incluyendo sistema de alquiler de vehículos y <code>categoria-service</code>).
-      </p>
-      <ul>
-        <li><strong>Infraestructura:</strong> Eureka Server, API Gateway, <code>categoria-service</code></li>
-        <li><strong>Dominios & BDs:</strong> Perfiles <code>dev</code>/<code>prod</code> YAML, <code>bd_cliente</code>, <code>bd_vehiculo</code>, <code>bd_alquiler</code></li>
-        <li><strong>Stack:</strong> Java, Spring Boot, Spring Cloud</li>
-      </ul>
-      <p><a href="https://github.com/ymerino-dev"><strong>Ver en GitHub →</strong></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><code>006</code> · Secure REST API (Spring Security + JWT)</h3>
-      <p><strong><code>Auth & RBAC</code> · <code>Stateless Security</code></strong></p>
-      <p>
-        API REST en Spring Boot protegida mediante autenticación sin estado con tokens JWT y control de acceso basado en roles.
-      </p>
-      <ul>
-        <li><strong>Seguridad:</strong> Spring Security, autenticación stateless con JWT</li>
-        <li><strong>Autorización:</strong> Control de acceso basado en roles</li>
-        <li><strong>Stack:</strong> Java, Spring Boot</li>
-      </ul>
-      <p><a href="https://github.com/ymerino-dev"><strong>Ver en GitHub →</strong></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><code>007</code> · PetClinic CI/CD (Jenkins) & Load Testing (JMeter)</h3>
-      <p><strong><code>DevOps & Performance QA</code> · <code>Linux + Nginx</code></strong></p>
-      <p>
-        Despliegue de PetClinic en servidor Ubuntu con MySQL y reverse proxy Nginx, pipeline CI/CD en Jenkins, pruebas unitarias/de integración y pruebas de carga concurrente de hasta 5,000 hilos en Apache JMeter.
-      </p>
-      <ul>
-        <li><strong>CI/CD & QA:</strong> <code>Jenkinsfile</code>, JUnit, Mockito, MockMvc, Log4J</li>
-        <li><strong>Carga & Servidor:</strong> Apache JMeter (hasta 5,000 hilos), Ubuntu, Nginx, MySQL</li>
-        <li><strong>Stack:</strong> Java / Spring, Linux, Jenkins, JMeter</li>
-      </ul>
-      <p><a href="https://github.com/ymerino-dev"><strong>Ver en GitHub →</strong></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><code>008</code> · CampusGPS, MuroCampus & Firebase + Room Apps</h3>
-      <p><strong><code>Android Native</code> · <code>Maps, Auth & Offline Sync</code></strong></p>
-      <p>
-        Aplicaciones Android en Kotlin y Jetpack Compose: mapas con OpenStreetMap (<code>osmdroid</code>), cálculo de distancias, MVVM, MuroCampus y aplicaciones que combinan Firebase Auth con persistencia local en Room.
-      </p>
-      <ul>
-        <li><strong>Mapas & UI:</strong> OpenStreetMap (<code>osmdroid</code>), cálculo de distancias, MVVM, MuroCampus</li>
-        <li><strong>Auth & Persistencia:</strong> Firebase Authentication + Room local caching</li>
-        <li><strong>Stack:</strong> Kotlin (2.0.21), Jetpack Compose</li>
-      </ul>
-      <p><a href="https://github.com/ymerino-dev"><strong>Ver en GitHub →</strong></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><code>009</code> · ESP32 WebSocket Control & MQTT Broker Lab</h3>
-      <p><strong><code>Real-Time IoT</code> · <code>WebSockets + Mosquitto</code></strong></p>
-      <p>
-        Sistemas IoT conectados: control de hardware ESP32 vía WebSockets con interfaz cliente en React, y control de LED en ESP8266/ESP32 mediante broker Eclipse Mosquitto MQTT configurado en Ubuntu.
-      </p>
-      <ul>
-        <li><strong>WebSockets & UI:</strong> ESP32 + interfaz cliente en React</li>
-        <li><strong>MQTT Broker:</strong> Eclipse Mosquitto en Ubuntu + ESP8266/ESP32</li>
-        <li><strong>Stack:</strong> C++, ESP32/ESP8266, Arduino, React, MQTT, WebSockets</li>
-      </ul>
-      <p><a href="https://github.com/ymerino-dev"><strong>Ver en GitHub →</strong></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><code>010</code> · Kyoto 03 & LDR Automatic Lighting</h3>
-      <p><strong><code>Hardware Prototyping</code> · <code>Sensors & Simulation</code></strong></p>
-      <p>
-        Prototipos físicos y simulaciones electrónicas: monitor de ruido para biblioteca con carcasa 3D (6×10×13 cm), micrófono y pantalla de decibelios (<em>Kyoto 03</em>) documentado en Google Sites, y circuito de control automático de iluminación con LDR en Tinkercad.
-      </p>
-      <ul>
-        <li><strong>Kyoto 03:</strong> Carcasa 3D (6 cm alto × 10 cm ancho × 13 cm largo), micrófono, pantalla dB, Google Sites</li>
-        <li><strong>Iluminación LDR:</strong> Arduino UNO R3, LDR, resistor 10 kΩ, LED en Tinkercad Circuits</li>
-        <li><strong>Stack:</strong> C++, Arduino UNO R3, Tinkercad Circuits, 3D Design</li>
-      </ul>
-      <p><a href="https://github.com/ymerino-dev"><strong>Ver en GitHub →</strong></a></p>
-    </td>
-  </tr>
-</table>
-
-> **`011+ · Próximos Proyectos y Aplicaciones:** Cada nueva aplicación o experimento que desarrolle en el futuro se integrará a este catálogo manteniendo su propio repositorio independiente.
-
----
-
-## ◈ Arquitectura y Conexiones
+<details id="-diagrama-de-arquitectura">
+  <summary><h3>▸ Ver Diagrama Interactivo de Arquitectura & Roadmap de Aprendizaje</h3></summary>
+  <br/>
 
 ```mermaid
-flowchart TB
-    CORE(("<b>NEXORA LAB</b><br/>ymerino-dev"))
-
-    CORE ==> APP["<b>APPLICATIONS & PRODUCTS</b><br/>001 SeñasApp · 002 Rossy App · 003 BOOKVERSE"]
-    CORE ==> MOB["<b>MOBILE ECOSYSTEM</b><br/>008 CampusGPS · MuroCampus · Firebase + Room"]
-    CORE ==> BCK["<b>BACKEND & SECURITY</b><br/>004 Retry/Bulkhead · 005 Eureka/Gateway · 006 JWT"]
-    CORE ==> OPS["<b>DEVOPS, QA & INFRA</b><br/>007 Jenkins · JMeter (5k) · Ubuntu · Nginx"]
-    CORE ==> IOT["<b>IOT & EMBEDDED LAB</b><br/>009 ESP32 WebSockets + MQTT · 010 Kyoto 03 + LDR"]
-
-    APP -.-> FUT(["<b>011+ · FUTURE APPS</b><br/>Scalable Ecosystem"])
-    MOB -.-> FUT
-    BCK -.-> FUT
-    OPS -.-> FUT
-    IOT -.-> FUT
-
-    style CORE fill:#0D1B2A,stroke:#69D5C5,stroke-width:3px,color:#F8FAFC
-    style APP fill:#101820,stroke:#38BDF8,stroke-width:1.5px,color:#F8FAFC
-    style MOB fill:#101820,stroke:#69D5C5,stroke-width:1.5px,color:#F8FAFC
-    style BCK fill:#101820,stroke:#A78BFA,stroke-width:1.5px,color:#F8FAFC
-    style OPS fill:#101820,stroke:#FBBF24,stroke-width:1.5px,color:#F8FAFC
-    style IOT fill:#101820,stroke:#34D399,stroke-width:1.5px,color:#F8FAFC
-    style FUT fill:#070A0F,stroke:#69D5C5,stroke-dasharray: 5 5,color:#69D5C5
+flowchart LR
+    U[("👤 Usuario / Dispositivo")] --> FE["🌐 React Web / 📱 Kotlin App"]
+    U --> IOT["⚡ ESP32 / Arduino LDR"]
+    FE -->|HTTPS / JWT| GW["🛡️ API Gateway & Nginx"]
+    IOT -->|MQTT / WebSockets| BRK["📡 Mosquitto Broker"]
+    GW --> MS1["☕ Spring Boot Microservices"]
+    GW --> MS2["🐍 Django + MediaPipe IA"]
+    BRK --> MS1
+    MS1 --> DB[("🗄️ PostgreSQL / MySQL")]
+    MS2 --> DB
