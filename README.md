@@ -1,23 +1,10 @@
-<!-- ===================================================================== -->
-<!-- NEXORA LAB · ECOSYSTEM README HUB (BY A. — ANA YANIRA)                -->
-<!-- ===================================================================== -->
-
 <table>
   <tr>
-    <!-- ================================================================= -->
-    <!-- COLUMNA IZQUIERDA: SIDEBAR + PERFIL + FIRMA (26% ANCHO)           -->
-    <!-- ================================================================= -->
     <td width="26%" valign="top" align="center">
-
       <br/>
-      <!-- LOGO NEXORA LAB -->
       <img src="https://capsule-render.vercel.app/api?type=rect&color=0:070A0F,100:0D1B2A&height=90&text=N&fontSize=44&fontColor=38BDF8&desc=NEXORA%20LAB&descSize=12&descAlignY=82&descColor=F8FAFC" width="100%" alt="NEXORA LAB"/>
-
       <sub><code>BUILD · INNOVATE · SCALE</code></sub>
-
       <br/><br/>
-
-      <!-- MENÚ DE NAVEGACIÓN INTERACTIVO -->
       <table width="100%">
         <tr><td align="left"><a href="#-nexora-lab">🏠 <strong>Inicio</strong></a></td></tr>
         <tr><td align="left"><a href="#-mi-ecosistema">💠 <strong>Ecosistema</strong></a></td></tr>
@@ -27,10 +14,7 @@
         <tr><td align="left"><a href="#-stack--herramientas">⚙️ <strong>Stack & Tools</strong></a></td></tr>
         <tr><td align="left"><a href="#-aprendizaje-y-próximos-retos">🚀 <strong>Roadmap</strong></a></td></tr>
       </table>
-
       <br/>
-
-      <!-- TARJETA DE PERFIL -->
       <table width="100%">
         <tr>
           <td align="center">
@@ -42,7 +26,6 @@
             <br/><br/>
             <em>"Ideas que se convierten en soluciones digitales."</em>
             <br/><br/>
-            <!-- REDES SOCIALES -->
             <a href="https://github.com/ymerino-dev"><img src="https://img.shields.io/badge/-GitHub-0D1B2A?style=flat-square&logo=github&logoColor=69D5C5" alt="GitHub"/></a>
             <a href="https://www.linkedin.com"><img src="https://img.shields.io/badge/-LinkedIn-0D1B2A?style=flat-square&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"/></a>
             <br/><br/>
@@ -50,43 +33,26 @@
           </td>
         </tr>
       </table>
-
     </td>
-
-    <!-- ================================================================= -->
-    <!-- COLUMNA DERECHA: DASHBOARD PRINCIPAL (74% ANCHO)                  -->
-    <!-- ================================================================= -->
     <td width="74%" valign="top">
-
-      <!-- BARRA SUPERIOR DE ESTADO -->
       <p align="right">
         <img src="https://img.shields.io/badge/PORTAFOLIO-001_%E2%86%92_%E2%88%9E-0D1B2A?style=flat-square&labelColor=070A0F&color=69D5C5" alt="Portafolio"/>
         &nbsp;
         <img src="https://img.shields.io/badge/STATUS-ONLINE-10B981?style=flat-square&labelColor=070A0F" alt="Online"/>
       </p>
-
-      <!-- HERO BANNER CON ESTÉTICA ORBITAL -->
-      <div align="center">
+      <div align="center" id="-nexora-lab">
         <img src="https://capsule-render.vercel.app/api?type=waving&color=0:070A0F,50:0F2942,100:1E1B4B&height=210&section=header&text=NEXORA%20LAB&fontSize=50&fontColor=F8FAFC&fontAlignY=38&desc=COMPLETE%20SOFTWARE%20ENGINEERING%20ECOSYSTEM%20%C2%B7%20WEB%20%C2%B7%20MOBILE%20%C2%B7%20CLOUD%20%C2%B7%20IOT%20%C2%B7%20AI&descSize=11&descAlignY=62&descColor=38BDF8" width="100%" alt="Hero NEXORA LAB"/>
       </div>
-
       <p>
         Un ecosistema vivo de proyectos, soluciones y aprendizajes para construir un futuro más inteligente. Cada tarjeta conecta directamente con su <strong>repositorio independiente</strong> en GitHub.
       </p>
-
       <p>
         <a href="#-catálogo-de-proyectos"><img src="https://img.shields.io/badge/Explorar_Proyectos_%E2%86%92-0EA5E9?style=for-the-badge&logoColor=white" alt="Explorar"/></a>
         &nbsp;
         <a href="https://github.com/ymerino-dev?tab=repositories"><img src="https://img.shields.io/badge/%E2%96%B6_Ver_Todos_los_Repos-0D1B2A?style=for-the-badge&logo=github&logoColor=69D5C5" alt="Repos"/></a>
       </p>
-
       <hr/>
-
-      <!-- =============================================================== -->
-      <!-- SECCIÓN 1: MI ECOSISTEMA (6 TRACKS EN GRID 3x2)                 -->
-      <!-- =============================================================== -->
       <h3 id="-mi-ecosistema">💠 Mi Ecosistema <sub><code>Un laboratorio de ingeniería en constante evolución · 001 hasta ∞</code></sub></h3>
-
       <table width="100%">
         <tr>
           <td width="33%" valign="top">
@@ -123,15 +89,8 @@
           </td>
         </tr>
       </table>
-
       <hr/>
-
-      <!-- =============================================================== -->
-      <!-- SECCIÓN 2: CATÁLOGO DE PROYECTOS (ENLACES A REPOSITORIOS)       -->
-      <!-- =============================================================== -->
       <h3 id="-catálogo-de-proyectos">💠 Catálogo de Proyectos <sub><code>Haz clic en cada proyecto para ir directo a su repositorio</code></sub></h3>
-
-      <!-- FILA 1 DE PROYECTOS DESTACADOS -->
       <table width="100%">
         <tr>
           <td width="33%" valign="top">
@@ -175,8 +134,6 @@
           </td>
         </tr>
       </table>
-
-      <!-- DESPLEGABLE INTERACTIVO PARA LOS PROYECTOS 006 AL 011+ -->
       <details id="-más-proyectos-del-ecosistema-006--011">
         <summary><strong>📂 Ver Catálogo Extendido (006 — 011+ · Backend, Microservicios, DevOps & Aprendizaje)</strong></summary>
         <br/>
@@ -225,15 +182,9 @@
           </tr>
         </table>
       </details>
-
       <hr/>
-
-      <!-- =============================================================== -->
-      <!-- SECCIÓN 3: BENTO GRID INFERIOR (ARQUITECTURA / STACK / CASOS)   -->
-      <!-- =============================================================== -->
       <table width="100%">
         <tr>
-          <!-- TARJETA 1: ARQUITECTURA -->
           <td width="34%" valign="top">
             <h4 id="-arquitectura-del-ecosistema">💠 Arquitectura del Ecosistema</h4>
             <sub>Conexiones que impulsan la innovación</sub>
@@ -245,8 +196,6 @@
             </ul>
             <a href="#-diagrama-de-arquitectura"><strong>Ver Arquitectura →</strong></a>
           </td>
-
-          <!-- TARJETA 2: STACK & HERRAMIENTAS -->
           <td width="33%" valign="top">
             <h4 id="-stack--herramientas">💠 Stack & Herramientas</h4>
             <sub>Tecnologías que dan vida a mis ideas</sub><br/><br/>
@@ -258,10 +207,8 @@
             <img src="https://img.shields.io/badge/Jenkins-0D1B2A?style=flat-square&logo=jenkins&logoColor=EF4444" alt="Jenkins"/>
             <img src="https://img.shields.io/badge/ESP32-0D1B2A?style=flat-square&logo=espressif&logoColor=69D5C5" alt="ESP32"/>
             <br/><br/>
-            <a href="#-roadmap-y-aprendizaje"><strong>Ver Stack Completo →</strong></a>
+            <a href="#-aprendizaje-y-próximos-retos"><strong>Ver Stack Completo →</strong></a>
           </td>
-
-          <!-- TARJETA 3: CASOS DE ESTUDIO -->
           <td width="33%" valign="top">
             <h4 id="-casos-de-estudio">💠 Casos de Estudio</h4>
             <sub>Ingeniería aplicada en acción</sub>
@@ -275,16 +222,11 @@
           </td>
         </tr>
       </table>
-
     </td>
   </tr>
 </table>
 
 ---
-
-<!-- ===================================================================== -->
-<!-- SECCIÓN EXPANDIBLE: DIAGRAMA DE ARQUITECTURA + ROADMAP DE APRENDIZAJE -->
-<!-- ===================================================================== -->
 
 <details id="-diagrama-de-arquitectura">
   <summary><h3>▸ Ver Diagrama Interactivo de Arquitectura & Roadmap de Aprendizaje</h3></summary>
